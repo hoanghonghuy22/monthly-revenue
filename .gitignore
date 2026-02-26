@@ -1,0 +1,8 @@
+.local/
+
+.settings/
+.objects/
+.tmh/
+
+# Log files
+*.log
